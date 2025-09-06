@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Dado
+comment1.params=cantidadCaras
+comment1.target=Dado(int)
+comment2.params=
+comment2.target=void\ lanzar()
+comment3.params=
+comment3.target=int\ getCaraActual()
+comment4.params=
+comment4.target=int\ getCaras()
+comment5.params=
+comment5.target=java.lang.String\ toString()
+numComments=6
